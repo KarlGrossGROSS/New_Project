@@ -110,7 +110,7 @@ Basic error handling is implemented:
   - Display a user-friendly error message (e.g. “Failed to load tickets”)
 - No advanced retry or recovery logic is implemented, as this is out of scope for an MVP
 
-Backend validation errors (HTTP 422) and not-found errors (HTTP 404) are handled generically.
+Backend errors are handled generically.
 
 ---
 
